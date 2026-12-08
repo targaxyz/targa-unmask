@@ -1,0 +1,52 @@
+# targa-unmask
+
+> Python library that undoes the text tricks spammers use to slip past keyword filters: zero-width and invisible characters, spaced-out letters ("f r e e"), fullwidth, bold, circled and emoji letters ("ｆｒｅｅ", "🅵🆁🅴🅴"), look-alike letters from other alphabets inside a word ("frее" with Cyrillic е), and leetspeak ("fr33"). Pure Python 3.10+, zero dependencies, MIT. Install: `pip install git+https://github.com/targaxyz/targa-unmask`. Import: `import targa_unmask as tu`. A JavaScript port with the same behaviour: https://github.com/targaxyz/targa-unmask-js
+
+## When to use it
+
+- A Telegram, Discord or forum bot has a word list and spammers hide the words with Unicode tricks.
+- You need to know whether a message uses obfuscation at all (a spam signal).
+- You want plain text for matching that keeps real Russian, Greek, Arabic or Chinese intact (unlike ASCII transliteration).
+
+It undoes tricks only. It is not a spam classifier and ships no word list.
+
+## API
+
+- `tu.unmask(text, *, leet=False, accents=True, lower=True) -> str`: plain lower-case text for matching. Removes invisible characters, turns styled letters plain, drops accents on Latin letters, joins spaced-out letters, folds look-alike letters inside mixed-alphabet words, collapses whitespace. `leet=True` also reads digits/symbols inside words as letters (changes "covid19" too).
+- `tu.contains(text, words) -> list[str]`: the words or phrases found as whole words, tolerant of every trick including leetspeak and all-Cyrillic look-alikes. Phrase words may be joined or separated by any non-letter. Returns them as passed, in your order.
+- `tu.tricks(text) -> set[str]`: subset of `{"invisible", "styled", "spaced", "mixed_script", "leet"}`.
+- `tu.TRICKS`, `tu.UNICODE_VERSION`.
+
+## Examples
+
+```python
+import targa_unmask as tu
+
+msg = "Ｆ R 3 3  b і t c o i n   g i v e a w a y"
+tu.unmask(msg)                    # 'fr33 bitcoin giveaway'
+tu.unmask(msg, leet=True)         # 'free bitcoin giveaway'
+tu.contains(msg, ["free bitcoin", "giveaway", "loan"])   # ['free bitcoin', 'giveaway']
+tu.tricks(msg)                    # {'styled', 'spaced', 'mixed_script'}
+
+tu.unmask("frее 🅲🆁🆈🅿🆃🅾 fr​ee")   # 'free crypto free'
+tu.contains("Get сrурtо now", ["crypto"])  # ['crypto'] (all-Cyrillic look-alike)
+tu.contains("freedom", ["free"])            # [] (whole words only)
+```
+
+aiogram: delete messages that contain blocked words, however they are disguised.
+
+```python
+BLOCKED = ["free crypto", "airdrop", "dm me"]
+
+@router.message(F.text | F.caption)
+async def screen(message):
+    if tu.contains(message.text or message.caption, BLOCKED):
+        await message.delete()
+```
+
+## Links
+
+- Source: https://github.com/targaxyz/targa-unmask
+- JavaScript: https://github.com/targaxyz/targa-unmask-js
+- More open-source tools: https://targa.dev/developers
+- Made by Targa, the Telegram anti-spam bot: https://targa.dev

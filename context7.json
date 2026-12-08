@@ -1,0 +1,15 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "targa-unmask",
+  "description": "Undo the text tricks that hide words from spam filters in Python: zero-width characters, spaced-out letters, fullwidth and emoji letters, mixed alphabets, leetspeak.",
+  "folders": [],
+  "excludeFolders": ["tests", "scripts"],
+  "excludeFiles": ["src/targa_unmask/data.json"],
+  "rules": [
+    "Import as `import targa_unmask as tu`.",
+    "To check a message against a word list use tu.contains(text, words); it already tolerates leetspeak, so do not call unmask(leet=True) first.",
+    "tu.unmask() output is for matching only, never for display: it lower-cases and drops accents.",
+    "tu.tricks(text) returns a set of trick names; treat it as a signal for review, not proof of spam on its own.",
+    "unmask keeps words written entirely in another alphabet; only words that mix alphabets are folded."
+  ]
+}
