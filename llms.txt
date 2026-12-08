@@ -1,6 +1,6 @@
 # targa-unmask
 
-> Python library that undoes the text tricks spammers use to slip past keyword filters: zero-width and invisible characters, spaced-out letters ("f r e e"), fullwidth, bold, circled and emoji letters ("ｆｒｅｅ", "🅵🆁🅴🅴"), look-alike letters from other alphabets inside a word ("frее" with Cyrillic е), and leetspeak ("fr33"). Pure Python 3.10+, zero dependencies, MIT. Install: `pip install git+https://github.com/targaxyz/targa-unmask`. Import: `import targa_unmask as tu`. A JavaScript port with the same behaviour: `npm install targa-unmask` (https://github.com/targaxyz/targa-unmask-js)
+> Python library that undoes the text tricks spammers use to slip past keyword filters: zero-width and invisible characters, spaced-out letters ("f r e e"), fullwidth, bold, circled and emoji letters ("ｆｒｅｅ", "🅵🆁🅴🅴"), look-alike letters from other alphabets inside a word ("frее" with Cyrillic е), and leetspeak ("fr33"). Pure Python 3.10+, zero dependencies, MIT. Install: `pip install targa-unmask`. Import: `import targa_unmask as tu`. A JavaScript port with the same behaviour: `npm install targa-unmask` (https://github.com/targaxyz/targa-unmask-js)
 
 ## When to use it
 

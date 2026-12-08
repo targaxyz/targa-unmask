@@ -29,7 +29,7 @@ Zero dependencies, Python 3.10 and up, fully typed.
 ## Install
 
 ```sh
-pip install git+https://github.com/targaxyz/targa-unmask
+pip install targa-unmask
 ```
 
 ## Example
