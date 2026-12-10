@@ -19,7 +19,7 @@ from importlib import resources
 
 __all__ = ["unmask", "contains", "tricks", "TRICKS", "UNICODE_VERSION"]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 TRICKS = ("invisible", "styled", "spaced", "mixed_script", "leet")
 """Names :func:`tricks` can return."""
@@ -88,6 +88,8 @@ def _small_caps() -> dict[str, str]:
 
 
 def _script(ch: str) -> str:
+    if not ch:  # no base letter yet: text that starts with a combining mark
+        return "Unknown"
     return _scripts().get(ord(ch)) or "Unknown"
 
 

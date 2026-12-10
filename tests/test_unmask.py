@@ -100,6 +100,16 @@ def test_strike_through_and_zalgo():
     assert "styled" in tu.tricks("f̶r̶e̶e̶")
 
 
+@pytest.mark.parametrize("text", ["\u0301free", "\u0336spam", "\u200b\u0301free", "\u20dd", "\u0301"])
+def test_text_that_starts_with_a_combining_mark(text):
+    # No base letter yet: this used to raise TypeError from every entry point.
+    plain = tu.unmask(text)
+    assert plain == plain.strip("\u0301\u0336\u20dd")
+    tu.tricks(text)
+    assert tu.contains(text, ["free", "spam"]) == ([plain] if plain in ("free", "spam") else [])
+    assert tu.contains("free money", ["\u0301free"]) == ["\u0301free"]
+
+
 def test_accents_in_other_scripts_are_kept():
     assert tu.unmask("नमस्ते") == "नमस्ते"
     assert tu.unmask("Ελληνικά") == "ελληνικά"
