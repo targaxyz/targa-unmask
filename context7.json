@@ -1,15 +1,28 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "targa-unmask",
-  "description": "Undo the text tricks that hide words from spam filters in Python: zero-width characters, spaced-out letters, fullwidth and emoji letters, mixed alphabets, leetspeak.",
+  "description": "Undo the text tricks that hide words from spam filters in Python: zero-width characters, spaced-out letters, fullwidth and emoji letters, mixed alphabets, leetspeak, hidden tag text. Reports each disguised word as a Finding with its place, confidence and reasons.",
   "folders": [],
-  "excludeFolders": ["tests", "scripts"],
-  "excludeFiles": ["src/targa_unmask/data.json"],
+  "excludeFolders": [
+    "tests",
+    "scripts"
+  ],
+  "excludeFiles": [
+    "src/targa_unmask/data.json",
+    "tests/rust_expected.json",
+    "tests/vectors.json",
+    "tests/disguised.json",
+    "tests/innocent.json"
+  ],
   "rules": [
     "Import as `import targa_unmask as tu`.",
     "To check a message against a word list use tu.contains(text, words); it already tolerates leetspeak, so do not call unmask(leet=True) first.",
     "tu.unmask() output is for matching only, never for display: it lower-cases and drops accents.",
     "tu.tricks(text) returns a set of trick names; treat it as a signal for review, not proof of spam on its own.",
-    "unmask keeps words written entirely in another alphabet; only words that mix alphabets are folded."
+    "unmask keeps words written entirely in another alphabet; only words that mix alphabets are folded.",
+    "tu.findings(text) returns targa_finding.Finding objects; match on f.label and f.reasons[i].code, never on the detail text.",
+    "Finding spans count code points: text[f.span.start:f.span.end]. f.to_dict() carries UTF-8 byte offsets, the same as the Rust crate.",
+    "To report a match found in unmasked text where the person wrote it, use u = tu.unmask_mapped(text) and u.original_span(start, end).",
+    "Options() keeps the 0.1 behaviour of unmask; Options.thorough() turns on split_letters, tags, emoji_letters, leet_in_context and strike_through."
   ]
 }

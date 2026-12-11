@@ -1,6 +1,6 @@
 # targa-unmask
 
-> Python library that undoes the text tricks spammers use to slip past keyword filters: zero-width and invisible characters, spaced-out letters ("f r e e"), fullwidth, bold, circled and emoji letters ("ｆｒｅｅ", "🅵🆁🅴🅴"), look-alike letters from other alphabets inside a word ("frее" with Cyrillic е), and leetspeak ("fr33"). Pure Python 3.10+, zero dependencies, MIT. Install: `pip install targa-unmask`. Import: `import targa_unmask as tu`. A JavaScript port with the same behaviour: `npm install targa-unmask` (https://github.com/targaxyz/targa-unmask-js)
+> Python library that undoes the text tricks spammers use to slip past keyword filters: zero-width and invisible characters, spaced-out letters ("f r e e"), fullwidth, bold, circled and emoji letters ("ｆｒｅｅ", "🅵🆁🅴🅴"), look-alike letters from other alphabets inside a word ("frее" with Cyrillic е), and leetspeak ("fr33"). Reports each disguised word as a Finding (kind, label, value, span, confidence, reasons) shared by the Targa tools. Pure Python 3.10+, depends only on targa-finding, MIT. Install: `pip install targa-unmask`. Import: `import targa_unmask as tu`. A JavaScript port with the same behaviour: `npm install targa-unmask` (https://github.com/targaxyz/targa-unmask-js)
 
 ## When to use it
 
@@ -15,7 +15,11 @@ It undoes tricks only. It is not a spam classifier and ships no word list.
 - `tu.unmask(text, *, leet=False, accents=True, lower=True) -> str`: plain lower-case text for matching. Removes invisible characters, turns styled letters plain, drops accents on Latin letters, joins spaced-out letters, folds look-alike letters inside mixed-alphabet words, collapses whitespace. `leet=True` also reads digits/symbols inside words as letters (changes "covid19" too).
 - `tu.contains(text, words) -> list[str]`: the words or phrases found as whole words, tolerant of every trick including leetspeak and all-Cyrillic look-alikes. Phrase words may be joined or separated by any non-letter. Returns them as passed, in your order.
 - `tu.tricks(text) -> set[str]`: subset of `{"invisible", "styled", "spaced", "mixed_script", "leet"}`.
-- `tu.TRICKS`, `tu.UNICODE_VERSION`.
+- `tu.findings(text) -> list[Finding]`: every disguised word, with `Options.thorough()`. Finding: `kind` (Kind.DISGUISE), `label` ("invisible", "styled", "spaced", "mixed_script", "leet", "tags"), `value` (the plain word), `span` (`text[span.start:span.end]` is what was written; byte and UTF-16 offsets too), `confidence` (LOW < MEDIUM < HIGH), `reasons` (stable `code` + `detail`). `f.to_dict()` gives the same JSON as the Rust crate.
+- `tu.findings_with(text, options) -> list[Finding]`: the same for your own `Options`.
+- `tu.unmask_mapped(text, options=None) -> Unmasked`: `.text` equals `unmask(text, options)`; `.original_span(start, end)` maps a code-point range of `.text` to a `Span` of the original.
+- `tu.Options(leet=False, accents=True, lower=True, split_letters=False, tags=False, emoji_letters=False, leet_in_context=False, strike_through=False)`; `Options.thorough()` turns on the five wider switches; `opts.replace(**changes)`. `tu.unmask(text, options)` accepts one.
+- `tu.TRICKS`, `tu.UNICODE_VERSION`; `Finding`, `Kind`, `Confidence`, `Span`, `Reason` re-exported from targa-finding.
 
 ## Examples
 
@@ -31,6 +35,9 @@ tu.tricks(msg)                    # {'styled', 'spaced', 'mixed_script'}
 tu.unmask("frее 🅲🆁🆈🅿🆃🅾 fr​ee")   # 'free crypto free'
 tu.contains("Get сrурtо now", ["crypto"])  # ['crypto'] (all-Cyrillic look-alike)
 tu.contains("freedom", ["free"])            # [] (whole words only)
+
+[(f.label, f.value, f.confidence) for f in tu.findings("Сlaim your f-r-e-e b1tc01n5")]
+# [('mixed_script', 'claim', HIGH), ('spaced', 'free', MEDIUM), ('leet', 'bitcoins', LOW)]
 ```
 
 aiogram: delete messages that contain blocked words, however they are disguised.
@@ -49,4 +56,5 @@ async def screen(message):
 - Source: https://github.com/targaxyz/targa-unmask-py
 - JavaScript: `npm install targa-unmask` (https://github.com/targaxyz/targa-unmask-js)
 - More open-source tools: https://targa.dev/developers
-- Made by Targa, the Telegram anti-spam bot: https://targa.dev
+- Shared result type: https://github.com/targaxyz/targa-finding-py
+- Built and used by Targa: https://targa.dev

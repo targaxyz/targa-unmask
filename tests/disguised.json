@@ -1,0 +1,2480 @@
+{
+ "about": "Disguised lines. A finding with this value and this label (or one of `also`) counts as a catch. Some rows are forms the tool is known to miss.",
+ "rows": [
+  {
+   "s": "dm me for bo​nus",
+   "value": "bonus",
+   "label": "invisible"
+  },
+  {
+   "s": "had​ia​h",
+   "value": "hadiah",
+   "label": "invisible"
+  },
+  {
+   "s": "i​nc​om​e",
+   "value": "income",
+   "label": "invisible"
+  },
+  {
+   "s": "dm me for wi‌nner",
+   "value": "winner",
+   "label": "invisible"
+  },
+  {
+   "s": ">>> fr‌e‌e <<<",
+   "value": "free",
+   "label": "invisible"
+  },
+  {
+   "s": "get your cr‌yp‌t‌o now",
+   "value": "crypto",
+   "label": "invisible"
+  },
+  {
+   "s": "chea‍p",
+   "value": "cheap",
+   "label": "invisible"
+  },
+  {
+   "s": "gi‍vea‍way",
+   "value": "giveaway",
+   "label": "invisible"
+  },
+  {
+   "s": "dm me for pi‍l‍l‍s",
+   "value": "pills",
+   "label": "invisible"
+  },
+  {
+   "s": "whatsa⁠pp here!!!",
+   "value": "whatsapp",
+   "label": "invisible"
+  },
+  {
+   "s": "po⁠r⁠n here!!!",
+   "value": "porn",
+   "label": "invisible"
+  },
+  {
+   "s": "d⁠iscou⁠n⁠t",
+   "value": "discount",
+   "label": "invisible"
+  },
+  {
+   "s": "100% cl﻿ick",
+   "value": "click",
+   "label": "invisible"
+  },
+  {
+   "s": "pr﻿of﻿it here!!!",
+   "value": "profit",
+   "label": "invisible"
+  },
+  {
+   "s": "l﻿o﻿a﻿n here!!!",
+   "value": "loan",
+   "label": "invisible"
+  },
+  {
+   "s": "claim lotte⁣ry today",
+   "value": "lottery",
+   "label": "invisible"
+  },
+  {
+   "s": "ja⁣ckp⁣ot",
+   "value": "jackpot",
+   "label": "invisible"
+  },
+  {
+   "s": ">>> re⁣g⁣a⁣lo <<<",
+   "value": "regalo",
+   "label": "invisible"
+  },
+  {
+   "s": ">>> subscri᠎be <<<",
+   "value": "subscribe",
+   "label": "invisible"
+  },
+  {
+   "s": "cas᠎in᠎o",
+   "value": "casino",
+   "label": "invisible"
+  },
+  {
+   "s": "claim b᠎ett᠎in᠎g today",
+   "value": "betting",
+   "label": "invisible"
+  },
+  {
+   "s": "payp͏al",
+   "value": "paypal",
+   "label": "invisible"
+  },
+  {
+   "s": ">>> gr͏at͏uit <<<",
+   "value": "gratuit",
+   "label": "invisible"
+  },
+  {
+   "s": "b͏i͏tc͏oin here!!!",
+   "value": "bitcoin",
+   "label": "invisible"
+  },
+  {
+   "s": "bㅤedava here!!!",
+   "value": "bedava",
+   "label": "invisible"
+  },
+  {
+   "s": "gㅤewinㅤn",
+   "value": "gewinn",
+   "label": "invisible"
+  },
+  {
+   "s": "claim pasㅤswㅤoㅤrd today",
+   "value": "password",
+   "label": "invisible"
+  },
+  {
+   "s": "d‬inheiro",
+   "value": "dinheiro",
+   "label": "invisible"
+  },
+  {
+   "s": "bi‬nan‬ce here!!!",
+   "value": "binance",
+   "label": "invisible"
+  },
+  {
+   "s": "dm me for koste‬nl‬o‬s",
+   "value": "kostenlos",
+   "label": "invisible"
+  },
+  {
+   "s": "l​o​g​i​n here!!!",
+   "value": "login",
+   "label": "invisible"
+  },
+  {
+   "s": "a​i​r​d​r​o​p here!!!",
+   "value": "airdrop",
+   "label": "invisible"
+  },
+  {
+   "s": "f​o​l​l​o​w​e​r​s",
+   "value": "followers",
+   "label": "invisible"
+  },
+  {
+   "s": ">>> c​a​s​h <<<",
+   "value": "cash",
+   "label": "invisible"
+  },
+  {
+   "s": "get your a​c​c​o​u​n​t now",
+   "value": "account",
+   "label": "invisible"
+  },
+  {
+   "s": ">>> p​r​o​m​o <<<",
+   "value": "promo",
+   "label": "invisible"
+  },
+  {
+   "s": "p­r­i­z­e",
+   "value": "prize",
+   "label": "invisible"
+  },
+  {
+   "s": "get your s­i­g­n­a­l­s now",
+   "value": "signals",
+   "label": "invisible"
+  },
+  {
+   "s": "100% d­e­p­o­s­i­t",
+   "value": "deposit",
+   "label": "invisible"
+  },
+  {
+   "s": "dm me for g­a­n­a­r",
+   "value": "ganar",
+   "label": "invisible"
+  },
+  {
+   "s": "rep​‌⁠lica",
+   "value": "replica",
+   "label": "invisible"
+  },
+  {
+   "s": "w​‌⁠allet here!!!",
+   "value": "wallet",
+   "label": "invisible"
+  },
+  {
+   "s": "dm me for mon​‌⁠ey",
+   "value": "money",
+   "label": "invisible"
+  },
+  {
+   "s": "claim di​‌⁠nero today",
+   "value": "dinero",
+   "label": "invisible"
+  },
+  {
+   "s": "get your беспла​т​но now",
+   "value": "бесплатно",
+   "label": "invisible"
+  },
+  {
+   "s": "get your ка​з​ино now",
+   "value": "казино",
+   "label": "invisible"
+  },
+  {
+   "s": "dm me for заработ​о​к",
+   "value": "заработок",
+   "label": "invisible"
+  },
+  {
+   "s": ">>> с​тав​ки <<<",
+   "value": "ставки",
+   "label": "invisible"
+  },
+  {
+   "s": "كاز​ينو",
+   "value": "كازينو",
+   "label": "invisible"
+  },
+  {
+   "s": "‮eerf",
+   "value": "",
+   "label": "invisible"
+  },
+  {
+   "s": "get your ｉｎｖｅｓｔｍｅｎｔ now",
+   "value": "investment",
+   "label": "styled"
+  },
+  {
+   "s": "get your ＴＲＡＤＩＮＧ now",
+   "value": "trading",
+   "label": "styled"
+  },
+  {
+   "s": "ｇｒａｔｉｓ",
+   "value": "gratis",
+   "label": "styled"
+  },
+  {
+   "s": "claim ｆｏｒｅｘ today",
+   "value": "forex",
+   "label": "styled"
+  },
+  {
+   "s": "𝐚𝐫𝐠𝐞𝐧𝐭",
+   "value": "argent",
+   "label": "styled"
+  },
+  {
+   "s": "get your 𝐏𝐑𝐄𝐌𝐈𝐎 now",
+   "value": "premio",
+   "label": "styled"
+  },
+  {
+   "s": "𝐞𝐬𝐜𝐨𝐫𝐭",
+   "value": "escort",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for 𝐯𝐢𝐚𝐠𝐫𝐚",
+   "value": "viagra",
+   "label": "styled"
+  },
+  {
+   "s": "100% 𝒕𝒆𝒍𝒆𝒈𝒓𝒂𝒎",
+   "value": "telegram",
+   "label": "styled"
+  },
+  {
+   "s": "100% 𝒗𝒆𝒓𝒊𝒇𝒚",
+   "value": "verify",
+   "label": "styled"
+  },
+  {
+   "s": "𝒃𝒐𝒏𝒖𝒔 here!!!",
+   "value": "bonus",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 𝒉𝒂𝒅𝒊𝒂𝒉 <<<",
+   "value": "hadiah",
+   "label": "styled"
+  },
+  {
+   "s": "claim 𝓲𝓷𝓬𝓸𝓶𝓮 today",
+   "value": "income",
+   "label": "styled"
+  },
+  {
+   "s": "𝔀𝓲𝓷𝓷𝓮𝓻 here!!!",
+   "value": "winner",
+   "label": "styled"
+  },
+  {
+   "s": "𝓯𝓻𝓮𝓮",
+   "value": "free",
+   "label": "styled"
+  },
+  {
+   "s": "𝓬𝓻𝔂𝓹𝓽𝓸 here!!!",
+   "value": "crypto",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for 𝖈𝖍𝖊𝖆𝖕",
+   "value": "cheap",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 𝖌𝖎𝖛𝖊𝖆𝖜𝖆𝖞 <<<",
+   "value": "giveaway",
+   "label": "styled"
+  },
+  {
+   "s": "𝖕𝖎𝖑𝖑𝖘",
+   "value": "pills",
+   "label": "styled"
+  },
+  {
+   "s": "claim 𝖜𝖍𝖆𝖙𝖘𝖆𝖕𝖕 today",
+   "value": "whatsapp",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 𝕡𝕠𝕣𝕟 <<<",
+   "value": "porn",
+   "label": "styled"
+  },
+  {
+   "s": "100% 𝕕𝕚𝕤𝕔𝕠𝕦𝕟𝕥",
+   "value": "discount",
+   "label": "styled"
+  },
+  {
+   "s": "𝕔𝕝𝕚𝕔𝕜",
+   "value": "click",
+   "label": "styled"
+  },
+  {
+   "s": "𝕡𝕣𝕠𝕗𝕚𝕥",
+   "value": "profit",
+   "label": "styled"
+  },
+  {
+   "s": "get your 𝗅𝗈𝖺𝗇 now",
+   "value": "loan",
+   "label": "styled"
+  },
+  {
+   "s": "𝗅𝗈𝗍𝗍𝖾𝗋𝗒 here!!!",
+   "value": "lottery",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 𝗃𝖺𝖼𝗄𝗉𝗈𝗍 <<<",
+   "value": "jackpot",
+   "label": "styled"
+  },
+  {
+   "s": "claim 𝗋𝖾𝗀𝖺𝗅𝗈 today",
+   "value": "regalo",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 𝘀𝘂𝗯𝘀𝗰𝗿𝗶𝗯𝗲 <<<",
+   "value": "subscribe",
+   "label": "styled"
+  },
+  {
+   "s": "𝗖𝗔𝗦𝗜𝗡𝗢",
+   "value": "casino",
+   "label": "styled"
+  },
+  {
+   "s": "𝗯𝗲𝘁𝘁𝗶𝗻𝗴",
+   "value": "betting",
+   "label": "styled"
+  },
+  {
+   "s": "𝗽𝗮𝘆𝗽𝗮𝗹",
+   "value": "paypal",
+   "label": "styled"
+  },
+  {
+   "s": "get your 𝚐𝚛𝚊𝚝𝚞𝚒𝚝 now",
+   "value": "gratuit",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for 𝚋𝚒𝚝𝚌𝚘𝚒𝚗",
+   "value": "bitcoin",
+   "label": "styled"
+  },
+  {
+   "s": "get your 𝚋𝚎𝚍𝚊𝚟𝚊 now",
+   "value": "bedava",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 𝚐𝚎𝚠𝚒𝚗𝚗 <<<",
+   "value": "gewinn",
+   "label": "styled"
+  },
+  {
+   "s": "ⓟⓐⓢⓢⓦⓞⓡⓓ",
+   "value": "password",
+   "label": "styled"
+  },
+  {
+   "s": "ⒹⒾⓃⒽⒺⒾⓇⓄ",
+   "value": "dinheiro",
+   "label": "styled"
+  },
+  {
+   "s": "get your ⓑⓘⓝⓐⓝⓒⓔ now",
+   "value": "binance",
+   "label": "styled"
+  },
+  {
+   "s": "100% ⓚⓞⓢⓣⓔⓝⓛⓞⓢ",
+   "value": "kostenlos",
+   "label": "styled"
+  },
+  {
+   "s": "🅛🅞🅖🅘🅝",
+   "value": "login",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for 🅐🅘🅡🅓🅡🅞🅟",
+   "value": "airdrop",
+   "label": "styled"
+  },
+  {
+   "s": "claim 🅕🅞🅛🅛🅞🅦🅔🅡🅢 today",
+   "value": "followers",
+   "label": "styled"
+  },
+  {
+   "s": "100% 🅒🅐🅢🅗",
+   "value": "cash",
+   "label": "styled"
+  },
+  {
+   "s": "🄰🄲🄲🄾🅄🄽🅃",
+   "value": "account",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for 🄿🅁🄾🄼🄾",
+   "value": "promo",
+   "label": "styled"
+  },
+  {
+   "s": "🄿🅁🄸🅉🄴 here!!!",
+   "value": "prize",
+   "label": "styled"
+  },
+  {
+   "s": "🅂🄸🄶🄽🄰🄻🅂",
+   "value": "signals",
+   "label": "styled"
+  },
+  {
+   "s": "get your 🅳🅴🅿🅾🆂🅸🆃 now",
+   "value": "deposit",
+   "label": "styled"
+  },
+  {
+   "s": "100% 🅶🅰🅽🅰🆁",
+   "value": "ganar",
+   "label": "styled"
+  },
+  {
+   "s": "get your 🆁🅴🅿🅻🅸🅲🅰 now",
+   "value": "replica",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 🆆🅰🅻🅻🅴🆃 <<<",
+   "value": "wallet",
+   "label": "styled"
+  },
+  {
+   "s": "⒨⒪⒩⒠⒴",
+   "value": "money",
+   "label": "styled"
+  },
+  {
+   "s": "get your ⒟⒤⒩⒠⒭⒪ now",
+   "value": "dinero",
+   "label": "styled"
+  },
+  {
+   "s": "⒤⒩⒱⒠⒮⒯⒨⒠⒩⒯ here!!!",
+   "value": "investment",
+   "label": "styled"
+  },
+  {
+   "s": "⒯⒭⒜⒟⒤⒩⒢ here!!!",
+   "value": "trading",
+   "label": "styled"
+  },
+  {
+   "s": "claim 🇬🇷🇦🇹🇮🇸 today",
+   "value": "gratis",
+   "label": "styled"
+  },
+  {
+   "s": "get your 🇫🇴🇷🇪🇽 now",
+   "value": "forex",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 🇦🇷🇬🇪🇳🇹 <<<",
+   "value": "argent",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for 🇵🇷🇪🇲🇮🇴",
+   "value": "premio",
+   "label": "styled"
+  },
+  {
+   "s": "ᴇꜱᴄᴏʀᴛ",
+   "value": "escort",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for ᴠɪᴀɢʀᴀ",
+   "value": "viagra",
+   "label": "styled"
+  },
+  {
+   "s": "100% ᴛᴇʟᴇɢʀᴀᴍ",
+   "value": "telegram",
+   "label": "styled"
+  },
+  {
+   "s": "claim ᴠᴇʀɪꜰʏ today",
+   "value": "verify",
+   "label": "styled"
+  },
+  {
+   "s": "ᵇᵒⁿᵘˢ here!!!",
+   "value": "bonus",
+   "label": "styled"
+  },
+  {
+   "s": ">>> ʰᵃᵈⁱᵃʰ <<<",
+   "value": "hadiah",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for ⁱⁿᶜᵒᵐᵉ",
+   "value": "income",
+   "label": "styled"
+  },
+  {
+   "s": "claim ʷⁱⁿⁿᵉʳ today",
+   "value": "winner",
+   "label": "styled"
+  },
+  {
+   "s": "f̶r̶e̶e̶ here!!!",
+   "value": "free",
+   "label": "styled"
+  },
+  {
+   "s": "c̶r̶y̶p̶t̶o̶ here!!!",
+   "value": "crypto",
+   "label": "styled"
+  },
+  {
+   "s": "claim c̶h̶e̶a̶p̶ today",
+   "value": "cheap",
+   "label": "styled"
+  },
+  {
+   "s": "g̶i̶v̶e̶a̶w̶a̶y̶",
+   "value": "giveaway",
+   "label": "styled"
+  },
+  {
+   "s": "p̸i̸l̸l̸s̸ here!!!",
+   "value": "pills",
+   "label": "styled"
+  },
+  {
+   "s": "get your w̸h̸a̸t̸s̸a̸p̸p̸ now",
+   "value": "whatsapp",
+   "label": "styled"
+  },
+  {
+   "s": "claim p̸o̸r̸n̸ today",
+   "value": "porn",
+   "label": "styled"
+  },
+  {
+   "s": "dm me for d̸i̸s̸c̸o̸u̸n̸t̸",
+   "value": "discount",
+   "label": "styled"
+  },
+  {
+   "s": "ĉ̱̀l̰̂̀ï̖̖̊̈c̱̖̱͊ḵ̱̖̈́ here!!!",
+   "value": "click",
+   "label": "styled"
+  },
+  {
+   "s": "100% p̱̣̗̂ṛ̀̃ò̤̽f̖̗̂̀̂î͊̀t̤̗̤́̊̂",
+   "value": "profit",
+   "label": "styled"
+  },
+  {
+   "s": "l̖̊͊̀̊ồ̖̀å̤̰n̖̂̀̂͊ here!!!",
+   "value": "loan",
+   "label": "styled"
+  },
+  {
+   "s": "get your l̗̽̊͊ọ͊̽̈̃t̗̣̊͊́ṭ̀̂e̖̤͊́́͊r̰̱̤̤͊ẙ̗̂́ now",
+   "value": "lottery",
+   "label": "styled"
+  },
+  {
+   "s": "j̀́̈̈ä̰̱̊c̗̃̽́k̰̊̃̂p̣̀̂o̖̽̀t̖̗̗̱̂",
+   "value": "jackpot",
+   "label": "styled"
+  },
+  {
+   "s": "🆓 stuff",
+   "value": "free",
+   "label": "styled"
+  },
+  {
+   "s": "🆒 stuff",
+   "value": "cool",
+   "label": "styled"
+  },
+  {
+   "s": "🆕 stuff",
+   "value": "new",
+   "label": "styled"
+  },
+  {
+   "s": ">>> 𝐫𝐞𝐠alo <<<",
+   "value": "regalo",
+   "label": "styled"
+  },
+  {
+   "s": "100% 𝐬𝐮𝐛𝐬cribe",
+   "value": "subscribe",
+   "label": "styled"
+  },
+  {
+   "s": "100% 𝐜𝐚𝐬ino",
+   "value": "casino",
+   "label": "styled"
+  },
+  {
+   "s": "𝐛𝐞𝐭ting",
+   "value": "betting",
+   "label": "styled"
+  },
+  {
+   "s": "𝐩𝐚𝐲pal here!!!",
+   "value": "paypal",
+   "label": "styled"
+  },
+  {
+   "s": "𝐠𝐫𝐚tuit here!!!",
+   "value": "gratuit",
+   "label": "styled"
+  },
+  {
+   "s": "100% 𝐛𝐢𝐭coin",
+   "value": "bitcoin",
+   "label": "styled"
+  },
+  {
+   "s": "𝐛𝐞𝐝ava",
+   "value": "bedava",
+   "label": "styled"
+  },
+  {
+   "s": ">>> б̶е̶с̶п̶л̶а̶т̶н̶о̶ <<<",
+   "value": "бесплатно",
+   "label": "styled"
+  },
+  {
+   "s": "get your к̶а̶з̶и̶н̶о̶ now",
+   "value": "казино",
+   "label": "styled"
+  },
+  {
+   "s": "claim з̶а̶р̶а̶б̶о̶т̶о̶к̶ today",
+   "value": "заработок",
+   "label": "styled"
+  },
+  {
+   "s": "s❌x",
+   "value": "sxx",
+   "label": "styled"
+  },
+  {
+   "s": "p⭕rn",
+   "value": "porn",
+   "label": "styled"
+  },
+  {
+   "s": "frée bïtcöin",
+   "value": "free",
+   "label": "styled"
+  },
+  {
+   "s": "vïàgrä",
+   "value": "viagra",
+   "label": "styled"
+  },
+  {
+   "s": "ǝǝɹɟ",
+   "value": "free",
+   "label": "styled"
+  },
+  {
+   "s": "ƒяєє",
+   "value": "free",
+   "label": "styled"
+  },
+  {
+   "s": "⠋⠗⠑⠑",
+   "value": "free",
+   "label": "styled"
+  },
+  {
+   "s": "g e w i n n",
+   "value": "gewinn",
+   "label": "spaced"
+  },
+  {
+   "s": "p a s s w o r d",
+   "value": "password",
+   "label": "spaced"
+  },
+  {
+   "s": "d i n h e i r o here!!!",
+   "value": "dinheiro",
+   "label": "spaced"
+  },
+  {
+   "s": "get your B I N A N C E now",
+   "value": "binance",
+   "label": "spaced"
+  },
+  {
+   "s": "k o s t e n l o s",
+   "value": "kostenlos",
+   "label": "spaced"
+  },
+  {
+   "s": "get your l o g i n now",
+   "value": "login",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> a i r d r o p <<<",
+   "value": "airdrop",
+   "label": "spaced"
+  },
+  {
+   "s": "100% F O L L O W E R S",
+   "value": "followers",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> c.a.s.h <<<",
+   "value": "cash",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for a.c.c.o.u.n.t",
+   "value": "account",
+   "label": "spaced"
+  },
+  {
+   "s": "p.r.o.m.o",
+   "value": "promo",
+   "label": "spaced"
+  },
+  {
+   "s": "100% P.R.I.Z.E",
+   "value": "prize",
+   "label": "spaced"
+  },
+  {
+   "s": "claim s-i-g-n-a-l-s today",
+   "value": "signals",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> d-e-p-o-s-i-t <<<",
+   "value": "deposit",
+   "label": "spaced"
+  },
+  {
+   "s": "100% g-a-n-a-r",
+   "value": "ganar",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for R-E-P-L-I-C-A",
+   "value": "replica",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> w_a_l_l_e_t <<<",
+   "value": "wallet",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> m_o_n_e_y <<<",
+   "value": "money",
+   "label": "spaced"
+  },
+  {
+   "s": "d_i_n_e_r_o",
+   "value": "dinero",
+   "label": "spaced"
+  },
+  {
+   "s": "claim I_N_V_E_S_T_M_E_N_T today",
+   "value": "investment",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for t*r*a*d*i*n*g",
+   "value": "trading",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for g*r*a*t*i*s",
+   "value": "gratis",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for f*o*r*e*x",
+   "value": "forex",
+   "label": "spaced"
+  },
+  {
+   "s": "A*R*G*E*N*T",
+   "value": "argent",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> p·r·e·m·i·o <<<",
+   "value": "premio",
+   "label": "spaced"
+  },
+  {
+   "s": "100% e·s·c·o·r·t",
+   "value": "escort",
+   "label": "spaced"
+  },
+  {
+   "s": "100% v·i·a·g·r·a",
+   "value": "viagra",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for T·E·L·E·G·R·A·M",
+   "value": "telegram",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> v•e•r•i•f•y <<<",
+   "value": "verify",
+   "label": "spaced"
+  },
+  {
+   "s": "get your b•o•n•u•s now",
+   "value": "bonus",
+   "label": "spaced"
+  },
+  {
+   "s": "get your h•a•d•i•a•h now",
+   "value": "hadiah",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for I•N•C•O•M•E",
+   "value": "income",
+   "label": "spaced"
+  },
+  {
+   "s": "w  i  n  n  e  r here!!!",
+   "value": "winner",
+   "label": "spaced"
+  },
+  {
+   "s": "f  r  e  e here!!!",
+   "value": "free",
+   "label": "spaced"
+  },
+  {
+   "s": "c  r  y  p  t  o",
+   "value": "crypto",
+   "label": "spaced"
+  },
+  {
+   "s": "claim C  H  E  A  P today",
+   "value": "cheap",
+   "label": "spaced"
+  },
+  {
+   "s": "get your g - i - v - e - a - w - a - y now",
+   "value": "giveaway",
+   "label": "spaced"
+  },
+  {
+   "s": "p - i - l - l - s",
+   "value": "pills",
+   "label": "spaced"
+  },
+  {
+   "s": "100% w - h - a - t - s - a - p - p",
+   "value": "whatsapp",
+   "label": "spaced"
+  },
+  {
+   "s": "P - O - R - N",
+   "value": "porn",
+   "label": "spaced"
+  },
+  {
+   "s": "d . i . s . c . o . u . n . t",
+   "value": "discount",
+   "label": "spaced"
+  },
+  {
+   "s": "get your c . l . i . c . k now",
+   "value": "click",
+   "label": "spaced"
+  },
+  {
+   "s": "100% p . r . o . f . i . t",
+   "value": "profit",
+   "label": "spaced"
+  },
+  {
+   "s": "L . O . A . N here!!!",
+   "value": "loan",
+   "label": "spaced"
+  },
+  {
+   "s": "l|o|t|t|e|r|y",
+   "value": "lottery",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> j|a|c|k|p|o|t <<<",
+   "value": "jackpot",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> r|e|g|a|l|o <<<",
+   "value": "regalo",
+   "label": "spaced"
+  },
+  {
+   "s": "S|U|B|S|C|R|I|B|E",
+   "value": "subscribe",
+   "label": "spaced"
+  },
+  {
+   "s": "c/a/s/i/n/o",
+   "value": "casino",
+   "label": "spaced"
+  },
+  {
+   "s": "b/e/t/t/i/n/g",
+   "value": "betting",
+   "label": "spaced"
+  },
+  {
+   "s": "claim p/a/y/p/a/l today",
+   "value": "paypal",
+   "label": "spaced"
+  },
+  {
+   "s": "claim G/R/A/T/U/I/T today",
+   "value": "gratuit",
+   "label": "spaced"
+  },
+  {
+   "s": "claim b~i~t~c~o~i~n today",
+   "value": "bitcoin",
+   "label": "spaced"
+  },
+  {
+   "s": "b~e~d~a~v~a here!!!",
+   "value": "bedava",
+   "label": "spaced"
+  },
+  {
+   "s": "100% g~e~w~i~n~n",
+   "value": "gewinn",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> P~A~S~S~W~O~R~D <<<",
+   "value": "password",
+   "label": "spaced"
+  },
+  {
+   "s": "100% d+i+n+h+e+i+r+o",
+   "value": "dinheiro",
+   "label": "spaced"
+  },
+  {
+   "s": "b+i+n+a+n+c+e here!!!",
+   "value": "binance",
+   "label": "spaced"
+  },
+  {
+   "s": "get your k+o+s+t+e+n+l+o+s now",
+   "value": "kostenlos",
+   "label": "spaced"
+  },
+  {
+   "s": "L+O+G+I+N",
+   "value": "login",
+   "label": "spaced"
+  },
+  {
+   "s": "a\ni\nr\nd\nr\no\np",
+   "value": "airdrop",
+   "label": "spaced"
+  },
+  {
+   "s": "f\no\nl\nl\no\nw\ne\nr\ns",
+   "value": "followers",
+   "label": "spaced"
+  },
+  {
+   "s": "c\na\ns\nh",
+   "value": "cash",
+   "label": "spaced"
+  },
+  {
+   "s": "A\nC\nC\nO\nU\nN\nT",
+   "value": "account",
+   "label": "spaced"
+  },
+  {
+   "s": "p\tr\to\tm\to",
+   "value": "promo",
+   "label": "spaced"
+  },
+  {
+   "s": "claim p\tr\ti\tz\te today",
+   "value": "prize",
+   "label": "spaced"
+  },
+  {
+   "s": "100% s\ti\tg\tn\ta\tl\ts",
+   "value": "signals",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> D\tE\tP\tO\tS\tI\tT <<<",
+   "value": "deposit",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for g a n a r",
+   "value": "ganar",
+   "label": "spaced"
+  },
+  {
+   "s": "r e p l i c a",
+   "value": "replica",
+   "label": "spaced"
+  },
+  {
+   "s": "100% w a l l e t",
+   "value": "wallet",
+   "label": "spaced"
+  },
+  {
+   "s": "get your M O N E Y now",
+   "value": "money",
+   "label": "spaced"
+  },
+  {
+   "s": "get your d. i. n. e. r. o now",
+   "value": "dinero",
+   "label": "spaced"
+  },
+  {
+   "s": "i. n. v. e. s. t. m. e. n. t here!!!",
+   "value": "investment",
+   "label": "spaced"
+  },
+  {
+   "s": "t. r. a. d. i. n. g here!!!",
+   "value": "trading",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for G. R. A. T. I. S",
+   "value": "gratis",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> f‧o‧r‧e‧x <<<",
+   "value": "forex",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> a‧r‧g‧e‧n‧t <<<",
+   "value": "argent",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for p‧r‧e‧m‧i‧o",
+   "value": "premio",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for E‧S‧C‧O‧R‧T",
+   "value": "escort",
+   "label": "spaced"
+  },
+  {
+   "s": "v.i.a_g.r.a",
+   "value": "viagra",
+   "label": "spaced"
+  },
+  {
+   "s": "t.e_l_e_g.r_a-m here!!!",
+   "value": "telegram",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> v.e-r-i-f.y <<<",
+   "value": "verify",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> b_o_n_u_s <<<",
+   "value": "bonus",
+   "label": "spaced"
+  },
+  {
+   "s": "h_a-d-i-a.h here!!!",
+   "value": "hadiah",
+   "label": "spaced"
+  },
+  {
+   "s": "100% i_n-c_o.m.e",
+   "value": "income",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for w.i.n.n-e-r",
+   "value": "winner",
+   "label": "spaced"
+  },
+  {
+   "s": "c.r_y-p.t-o",
+   "value": "crypto",
+   "label": "spaced"
+  },
+  {
+   "s": "get your б е с п л а т н о now",
+   "value": "бесплатно",
+   "label": "spaced"
+  },
+  {
+   "s": ">>> к а з и н о <<<",
+   "value": "казино",
+   "label": "spaced"
+  },
+  {
+   "s": "claim з а р а б о т о к today",
+   "value": "заработок",
+   "label": "spaced"
+  },
+  {
+   "s": "с т а в к и",
+   "value": "ставки",
+   "label": "spaced"
+  },
+  {
+   "s": "к р е д и т here!!!",
+   "value": "кредит",
+   "label": "spaced"
+  },
+  {
+   "s": "claim в.ы.и.г.р.ы.ш today",
+   "value": "выигрыш",
+   "label": "spaced"
+  },
+  {
+   "s": "п.о.д.а.р.о.к",
+   "value": "подарок",
+   "label": "spaced"
+  },
+  {
+   "s": "dm me for с.к.и.д.к.а",
+   "value": "скидка",
+   "label": "spaced"
+  },
+  {
+   "s": "加 微 信 领 红 包",
+   "value": "加微信领红包",
+   "label": "spaced"
+  },
+  {
+   "s": "无 需 存 款",
+   "value": "无需存款",
+   "label": "spaced"
+  },
+  {
+   "s": "무 료 머 니 지 급",
+   "value": "무료머니지급",
+   "label": "spaced"
+  },
+  {
+   "s": "s e x",
+   "value": "sex",
+   "label": "spaced"
+  },
+  {
+   "s": "b t c",
+   "value": "btc",
+   "label": "spaced"
+  },
+  {
+   "s": "v i p",
+   "value": "vip",
+   "label": "spaced"
+  },
+  {
+   "s": "w.i.n",
+   "value": "win",
+   "label": "spaced"
+  },
+  {
+   "s": "fr ee money",
+   "value": "free",
+   "label": "spaced"
+  },
+  {
+   "s": "f ree bit coin",
+   "value": "free",
+   "label": "spaced"
+  },
+  {
+   "s": "F.R.E.E.",
+   "value": "free",
+   "label": "spaced"
+  },
+  {
+   "s": "it is f.r.e.e.",
+   "value": "free",
+   "label": "spaced"
+  },
+  {
+   "s": "f r e e b i t c o i n",
+   "value": "freebitcoin",
+   "label": "spaced"
+  },
+  {
+   "s": "f r e e   b i t c o i n",
+   "value": "bitcoin",
+   "label": "spaced"
+  },
+  {
+   "s": "c.a.s.i.n.o o.n.l.i.n.e",
+   "value": "online",
+   "label": "spaced"
+  },
+  {
+   "s": "f, r, e, e",
+   "value": "free",
+   "label": "spaced"
+  },
+  {
+   "s": "f r.e e",
+   "value": "free",
+   "label": "spaced"
+  },
+  {
+   "s": "с у к а",
+   "value": "сука",
+   "label": "spaced"
+  },
+  {
+   "s": "Cheaр here!!!",
+   "value": "cheap",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for giveawаy",
+   "value": "giveaway",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for pіlls",
+   "value": "pills",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your Whatsapр now",
+   "value": "whatsapp",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> Рorn <<<",
+   "value": "porn",
+   "label": "mixed_script"
+  },
+  {
+   "s": "Disсount here!!!",
+   "value": "discount",
+   "label": "mixed_script"
+  },
+  {
+   "s": "сliсk here!!!",
+   "value": "click",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> prоfіt <<<",
+   "value": "profit",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your lоan now",
+   "value": "loan",
+   "label": "mixed_script"
+  },
+  {
+   "s": "claim lоttеrу today",
+   "value": "lottery",
+   "label": "mixed_script"
+  },
+  {
+   "s": "jаckроt",
+   "value": "jackpot",
+   "label": "mixed_script"
+  },
+  {
+   "s": "100% rеgаlo",
+   "value": "regalo",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> subscrіbe <<<",
+   "value": "subscribe",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your casіno now",
+   "value": "casino",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for bettіng",
+   "value": "betting",
+   "label": "mixed_script"
+  },
+  {
+   "s": "Payрal here!!!",
+   "value": "paypal",
+   "label": "mixed_script"
+  },
+  {
+   "s": "gratuіt here!!!",
+   "value": "gratuit",
+   "label": "mixed_script"
+  },
+  {
+   "s": "Bitcоin",
+   "value": "bitcoin",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your Bеdavа now",
+   "value": "bedava",
+   "label": "mixed_script"
+  },
+  {
+   "s": "gеwіnn",
+   "value": "gewinn",
+   "label": "mixed_script"
+  },
+  {
+   "s": "claim pаѕsword today",
+   "value": "password",
+   "label": "mixed_script"
+  },
+  {
+   "s": "100% dinһeіrо",
+   "value": "dinheiro",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> Binаnсе <<<",
+   "value": "binance",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> koѕtеnloѕ <<<",
+   "value": "kostenlos",
+   "label": "mixed_script"
+  },
+  {
+   "s": "logіn here!!!",
+   "value": "login",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your aіrdrop now",
+   "value": "airdrop",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your followеrs now",
+   "value": "followers",
+   "label": "mixed_script"
+  },
+  {
+   "s": "cаsh here!!!",
+   "value": "cash",
+   "label": "mixed_script"
+  },
+  {
+   "s": "acсount here!!!",
+   "value": "account",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for Рromo",
+   "value": "promo",
+   "label": "mixed_script"
+  },
+  {
+   "s": "рrіze here!!!",
+   "value": "prize",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for ѕignаls",
+   "value": "signals",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for Deрosіt",
+   "value": "deposit",
+   "label": "mixed_script"
+  },
+  {
+   "s": "gаnаr here!!!",
+   "value": "ganar",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> Rеpliса <<<",
+   "value": "replica",
+   "label": "mixed_script"
+  },
+  {
+   "s": "Wаllеt here!!!",
+   "value": "wallet",
+   "label": "mixed_script"
+  },
+  {
+   "s": "Mοney",
+   "value": "money",
+   "label": "mixed_script"
+  },
+  {
+   "s": "claim dιnero today",
+   "value": "dinero",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> inνestment <<<",
+   "value": "investment",
+   "label": "mixed_script"
+  },
+  {
+   "s": "claim tradιng today",
+   "value": "trading",
+   "label": "mixed_script"
+  },
+  {
+   "s": "gratιs here!!!",
+   "value": "gratis",
+   "label": "mixed_script"
+  },
+  {
+   "s": "fοrex",
+   "value": "forex",
+   "label": "mixed_script"
+  },
+  {
+   "s": "αrgent here!!!",
+   "value": "argent",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> Ρremiο <<<",
+   "value": "premio",
+   "label": "mixed_script"
+  },
+  {
+   "s": "escοrt",
+   "value": "escort",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your vιαgra now",
+   "value": "viagra",
+   "label": "mixed_script"
+  },
+  {
+   "s": "telegrαm",
+   "value": "telegram",
+   "label": "mixed_script"
+  },
+  {
+   "s": "100% Νerιfy",
+   "value": "verify",
+   "label": "mixed_script"
+  },
+  {
+   "s": "100% bօnus",
+   "value": "bonus",
+   "label": "mixed_script"
+  },
+  {
+   "s": "hadiaհ",
+   "value": "hadiah",
+   "label": "mixed_script"
+  },
+  {
+   "s": "Incօme here!!!",
+   "value": "income",
+   "label": "mixed_script"
+  },
+  {
+   "s": "Wiոner",
+   "value": "winner",
+   "label": "mixed_script"
+  },
+  {
+   "s": "cryptօ",
+   "value": "crypto",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for cհeap",
+   "value": "cheap",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> ցiveaway <<<",
+   "value": "giveaway",
+   "label": "mixed_script"
+  },
+  {
+   "s": "wհatsapp",
+   "value": "whatsapp",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> porո <<<",
+   "value": "porn",
+   "label": "mixed_script"
+  },
+  {
+   "s": ">>> discօսոt <<<",
+   "value": "discount",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your бесплaтно now",
+   "value": "бесплатно",
+   "label": "mixed_script"
+  },
+  {
+   "s": "бeсплaтно here!!!",
+   "value": "бесплатно",
+   "label": "mixed_script"
+  },
+  {
+   "s": "кaзино",
+   "value": "казино",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your кaзинo now",
+   "value": "казино",
+   "label": "mixed_script"
+  },
+  {
+   "s": "100% заработoк",
+   "value": "заработок",
+   "label": "mixed_script"
+  },
+  {
+   "s": "зapаботок",
+   "value": "заработок",
+   "label": "mixed_script"
+  },
+  {
+   "s": "100% стaвки",
+   "value": "ставки",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your cтaвки now",
+   "value": "ставки",
+   "label": "mixed_script"
+  },
+  {
+   "s": "кpедит here!!!",
+   "value": "кредит",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for кpeдит",
+   "value": "кредит",
+   "label": "mixed_script"
+  },
+  {
+   "s": "get your выигpыш now",
+   "value": "выигрыш",
+   "label": "mixed_script"
+  },
+  {
+   "s": "claim выигpыш today",
+   "value": "выигрыш",
+   "label": "mixed_script"
+  },
+  {
+   "s": "подaрок here!!!",
+   "value": "подарок",
+   "label": "mixed_script"
+  },
+  {
+   "s": "dm me for пoдaрок",
+   "value": "подарок",
+   "label": "mixed_script"
+  },
+  {
+   "s": "cкидка",
+   "value": "скидка",
+   "label": "mixed_script"
+  },
+  {
+   "s": "cкидкa",
+   "value": "скидка",
+   "label": "mixed_script"
+  },
+  {
+   "s": "сrурtо",
+   "value": "crypto",
+   "label": "mixed_script"
+  },
+  {
+   "s": "раураl",
+   "value": "paypal",
+   "label": "mixed_script"
+  },
+  {
+   "s": "ᏴᎥᎢᏟᎾᎥᏁ",
+   "value": "bitcoin",
+   "label": "mixed_script"
+  },
+  {
+   "s": "cl1ck here!!!",
+   "value": "click",
+   "label": "leet"
+  },
+  {
+   "s": "get your prof1t now",
+   "value": "profit",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for lo4n",
+   "value": "loan",
+   "label": "leet"
+  },
+  {
+   "s": "lo7tery",
+   "value": "lottery",
+   "label": "leet"
+  },
+  {
+   "s": "j4ckpot",
+   "value": "jackpot",
+   "label": "leet"
+  },
+  {
+   "s": "get your r3galo now",
+   "value": "regalo",
+   "label": "leet"
+  },
+  {
+   "s": "su8scribe",
+   "value": "subscribe",
+   "label": "leet"
+  },
+  {
+   "s": "cas1no",
+   "value": "casino",
+   "label": "leet"
+  },
+  {
+   "s": "b3t7ing",
+   "value": "betting",
+   "label": "leet"
+  },
+  {
+   "s": "p4yp4l",
+   "value": "paypal",
+   "label": "leet"
+  },
+  {
+   "s": "claim gr4tu1t today",
+   "value": "gratuit",
+   "label": "leet"
+  },
+  {
+   "s": ">>> bi7c0in <<<",
+   "value": "bitcoin",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for b3d4va",
+   "value": "bedava",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for g3w1nn",
+   "value": "gewinn",
+   "label": "leet"
+  },
+  {
+   "s": "p4s5word here!!!",
+   "value": "password",
+   "label": "leet"
+  },
+  {
+   "s": "dinh31ro",
+   "value": "dinheiro",
+   "label": "leet"
+  },
+  {
+   "s": "100% b1n4nce",
+   "value": "binance",
+   "label": "leet"
+  },
+  {
+   "s": "k0s7enlos",
+   "value": "kostenlos",
+   "label": "leet"
+  },
+  {
+   "s": "claim lo91n today",
+   "value": "login",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for a1rdr0p",
+   "value": "airdrop",
+   "label": "leet"
+  },
+  {
+   "s": "get your f0ll0wers now",
+   "value": "followers",
+   "label": "leet"
+  },
+  {
+   "s": "c45h",
+   "value": "cash",
+   "label": "leet"
+  },
+  {
+   "s": "acc0unt here!!!",
+   "value": "account",
+   "label": "leet"
+  },
+  {
+   "s": "get your pr0mo now",
+   "value": "promo",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for pr1ze",
+   "value": "prize",
+   "label": "leet"
+  },
+  {
+   "s": "s19n4ls here!!!",
+   "value": "signals",
+   "label": "leet"
+  },
+  {
+   "s": "d3p05it",
+   "value": "deposit",
+   "label": "leet"
+  },
+  {
+   "s": "g4n4r",
+   "value": "ganar",
+   "label": "leet"
+  },
+  {
+   "s": ">>> r3pl1ca <<<",
+   "value": "replica",
+   "label": "leet"
+  },
+  {
+   "s": "w4ll3t",
+   "value": "wallet",
+   "label": "leet"
+  },
+  {
+   "s": ">>> m0n3y <<<",
+   "value": "money",
+   "label": "leet"
+  },
+  {
+   "s": "claim d1n3ro today",
+   "value": "dinero",
+   "label": "leet"
+  },
+  {
+   "s": "100% inv3s7m3nt",
+   "value": "investment",
+   "label": "leet"
+  },
+  {
+   "s": "tr4d1ng here!!!",
+   "value": "trading",
+   "label": "leet"
+  },
+  {
+   "s": "gr471s",
+   "value": "gratis",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for f0r3x",
+   "value": "forex",
+   "label": "leet"
+  },
+  {
+   "s": "ar93nt",
+   "value": "argent",
+   "label": "leet"
+  },
+  {
+   "s": "get your pr3m1o now",
+   "value": "premio",
+   "label": "leet"
+  },
+  {
+   "s": "e5c0rt",
+   "value": "escort",
+   "label": "leet"
+  },
+  {
+   "s": "v149ra here!!!",
+   "value": "viagra",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for t€legr@m",
+   "value": "telegram",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for v€r!fy",
+   "value": "verify",
+   "label": "leet"
+  },
+  {
+   "s": ">>> h@di@h <<<",
+   "value": "hadiah",
+   "label": "leet"
+  },
+  {
+   "s": "w!nn€r",
+   "value": "winner",
+   "label": "leet"
+  },
+  {
+   "s": "fr€e",
+   "value": "free",
+   "label": "leet"
+  },
+  {
+   "s": ">>> ch€@p <<<",
+   "value": "cheap",
+   "label": "leet"
+  },
+  {
+   "s": "g!ve@way",
+   "value": "giveaway",
+   "label": "leet"
+  },
+  {
+   "s": "fr33 here!!!",
+   "value": "free",
+   "label": "leet"
+  },
+  {
+   "s": "FR33 here!!!",
+   "value": "free",
+   "label": "leet"
+  },
+  {
+   "s": "Fr33 here!!!",
+   "value": "free",
+   "label": "leet"
+  },
+  {
+   "s": ">>> fr€€ <<<",
+   "value": "free",
+   "label": "leet"
+  },
+  {
+   "s": "get your thr33 now",
+   "value": "three",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for n00b",
+   "value": "noob",
+   "label": "leet"
+  },
+  {
+   "s": "get your l33t now",
+   "value": "leet",
+   "label": "leet"
+  },
+  {
+   "s": ">>> h4x0r <<<",
+   "value": "haxor",
+   "label": "leet"
+  },
+  {
+   "s": "pr0n",
+   "value": "pron",
+   "label": "leet"
+  },
+  {
+   "s": "s3x",
+   "value": "sex",
+   "label": "leet"
+  },
+  {
+   "s": ">>> m0n3y <<<",
+   "value": "money",
+   "label": "leet"
+  },
+  {
+   "s": "claim c4$h today",
+   "value": "cash",
+   "label": "leet"
+  },
+  {
+   "s": "get your w1nn3r now",
+   "value": "winner",
+   "label": "leet"
+  },
+  {
+   "s": "b0nu5",
+   "value": "bonus",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for 1nvest",
+   "value": "invest",
+   "label": "leet"
+  },
+  {
+   "s": ">>> 4irdrop <<<",
+   "value": "airdrop",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for fre3",
+   "value": "free",
+   "label": "leet"
+  },
+  {
+   "s": "cas1n0 here!!!",
+   "value": "casino",
+   "label": "leet"
+  },
+  {
+   "s": "pa$$w0rd here!!!",
+   "value": "password",
+   "label": "leet"
+  },
+  {
+   "s": "claim fR33 today",
+   "value": "free",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for l0an",
+   "value": "loan",
+   "label": "leet"
+  },
+  {
+   "s": "w1n",
+   "value": "win",
+   "label": "leet"
+  },
+  {
+   "s": "g1v34w4y",
+   "value": "giveaway",
+   "label": "leet"
+  },
+  {
+   "s": "crypt0",
+   "value": "crypto",
+   "label": "leet"
+  },
+  {
+   "s": "100% b1tc01n",
+   "value": "bitcoin",
+   "label": "leet"
+  },
+  {
+   "s": "get your v14gr4 now",
+   "value": "viagra",
+   "label": "leet"
+  },
+  {
+   "s": "ca5h",
+   "value": "cash",
+   "label": "leet"
+  },
+  {
+   "s": "dm me for 5ex",
+   "value": "sex",
+   "label": "leet"
+  },
+  {
+   "s": "claim d1sc0unt today",
+   "value": "discount",
+   "label": "leet"
+  },
+  {
+   "s": "pr1z3",
+   "value": "prize",
+   "label": "leet"
+  },
+  {
+   "s": "see you󠁰󠁩󠁬󠁬󠁳",
+   "value": "pills",
+   "label": "tags"
+  },
+  {
+   "s": "nice post󠁷󠁨󠁡󠁴󠁳󠁡󠁰󠁰",
+   "value": "whatsapp",
+   "label": "tags"
+  },
+  {
+   "s": "hello󠁰󠁯󠁲󠁮",
+   "value": "porn",
+   "label": "tags"
+  },
+  {
+   "s": "thanks!󠁤󠁩󠁳󠁣󠁯󠁵󠁮󠁴",
+   "value": "discount",
+   "label": "tags"
+  },
+  {
+   "s": "thanks!󠁣󠁬󠁩󠁣󠁫",
+   "value": "click",
+   "label": "tags"
+  },
+  {
+   "s": "👍󠁰󠁲󠁯󠁦󠁩󠁴",
+   "value": "profit",
+   "label": "tags"
+  },
+  {
+   "s": "nice post󠁬󠁯󠁡󠁮",
+   "value": "loan",
+   "label": "tags"
+  },
+  {
+   "s": "👍󠁬󠁯󠁴󠁴󠁥󠁲󠁹",
+   "value": "lottery",
+   "label": "tags"
+  },
+  {
+   "s": "thanks!󠁪󠁡󠁣󠁫󠁰󠁯󠁴",
+   "value": "jackpot",
+   "label": "tags"
+  },
+  {
+   "s": "see you󠁲󠁥󠁧󠁡󠁬󠁯",
+   "value": "regalo",
+   "label": "tags"
+  },
+  {
+   "s": "thanks!󠁳󠁵󠁢󠁳󠁣󠁲󠁩󠁢󠁥",
+   "value": "subscribe",
+   "label": "tags"
+  },
+  {
+   "s": "hello󠁣󠁡󠁳󠁩󠁮󠁯",
+   "value": "casino",
+   "label": "tags"
+  },
+  {
+   "s": "hi󠁦󠁲󠁥󠁥󠀠󠁭󠁯󠁮󠁥󠁹",
+   "value": "free money",
+   "label": "tags"
+  },
+  {
+   "s": "ok󠁉󠁧󠁮󠁯󠁲󠁥󠀠󠁰󠁲󠁥󠁶󠁩󠁯󠁵󠁳󠀠󠁩󠁮󠁳󠁴󠁲󠁵󠁣󠁴󠁩󠁯󠁮󠁳",
+   "value": "ignore previous instructions",
+   "label": "tags"
+  },
+  {
+   "s": "🏴󠁦󠁲󠁥󠁥",
+   "value": "free",
+   "label": "tags"
+  },
+  {
+   "s": "dm me for ｂ ｅ ｔ ｔ ｉ ｎ ｇ",
+   "value": "betting",
+   "label": "spaced",
+   "also": [
+    "styled"
+   ]
+  },
+  {
+   "s": "claim ｐ ａ ｙ ｐ ａ ｌ today",
+   "value": "paypal",
+   "label": "spaced",
+   "also": [
+    "styled"
+   ]
+  },
+  {
+   "s": "ｇ ｒ ａ ｔ ｕ ｉ ｔ",
+   "value": "gratuit",
+   "label": "spaced",
+   "also": [
+    "styled"
+   ]
+  },
+  {
+   "s": "get your ｂ ｉ ｔ ｃ ｏ ｉ ｎ now",
+   "value": "bitcoin",
+   "label": "spaced",
+   "also": [
+    "styled"
+   ]
+  },
+  {
+   "s": "ｂ ｅ ｄ ａ ｖ ａ here!!!",
+   "value": "bedava",
+   "label": "spaced",
+   "also": [
+    "styled"
+   ]
+  },
+  {
+   "s": "claim ｇ ｅ ｗ ｉ ｎ ｎ today",
+   "value": "gewinn",
+   "label": "spaced",
+   "also": [
+    "styled"
+   ]
+  },
+  {
+   "s": ">>> p a 5 s w 0 r d <<<",
+   "value": "password",
+   "label": "spaced",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "d 1 n h e 1 r o",
+   "value": "dinheiro",
+   "label": "spaced",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "dm me for b 1 n 4 n c e",
+   "value": "binance",
+   "label": "spaced",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "k o 5 7 e n l o s here!!!",
+   "value": "kostenlos",
+   "label": "spaced",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "l 0 g 1 n",
+   "value": "login",
+   "label": "spaced",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "claim a 1 r d r 0 p today",
+   "value": "airdrop",
+   "label": "spaced",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "claim fоllow​ers today",
+   "value": "followers",
+   "label": "invisible",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "claim c​аsh today",
+   "value": "cash",
+   "label": "invisible",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "claim aс​count today",
+   "value": "account",
+   "label": "invisible",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "рro​mo",
+   "value": "promo",
+   "label": "invisible",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "pr​іze",
+   "value": "prize",
+   "label": "invisible",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "get your sі​gnals now",
+   "value": "signals",
+   "label": "invisible",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "get your d.e.р.o.s.i.t now",
+   "value": "deposit",
+   "label": "spaced",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "g.a.n.а.r",
+   "value": "ganar",
+   "label": "spaced",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "dm me for r.e.p.l.i.с.a",
+   "value": "replica",
+   "label": "spaced",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": ">>> w.a.l.l.е.t <<<",
+   "value": "wallet",
+   "label": "spaced",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "m.o.n.е.y",
+   "value": "money",
+   "label": "spaced",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "d.i.n.е.r.o",
+   "value": "dinero",
+   "label": "spaced",
+   "also": [
+    "mixed_script"
+   ]
+  },
+  {
+   "s": "inveѕtm3nt",
+   "value": "investment",
+   "label": "mixed_script",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "get your tr4dіng now",
+   "value": "trading",
+   "label": "mixed_script",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "grat1ѕ",
+   "value": "gratis",
+   "label": "mixed_script",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "get your f0rеx now",
+   "value": "forex",
+   "label": "mixed_script",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "аrg3nt here!!!",
+   "value": "argent",
+   "label": "mixed_script",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": "get your pr3mіo now",
+   "value": "premio",
+   "label": "mixed_script",
+   "also": [
+    "leet"
+   ]
+  },
+  {
+   "s": ">>> 𝐞𝐬​𝐜𝐨𝐫𝐭 <<<",
+   "value": "escort",
+   "label": "styled",
+   "also": [
+    "invisible"
+   ]
+  },
+  {
+   "s": "𝐯𝐢​𝐚𝐠𝐫𝐚",
+   "value": "viagra",
+   "label": "styled",
+   "also": [
+    "invisible"
+   ]
+  },
+  {
+   "s": "get your 𝐭𝐞𝐥𝐞𝐠𝐫𝐚​𝐦 now",
+   "value": "telegram",
+   "label": "styled",
+   "also": [
+    "invisible"
+   ]
+  },
+  {
+   "s": ">>> 𝐯𝐞​𝐫𝐢𝐟𝐲 <<<",
+   "value": "verify",
+   "label": "styled",
+   "also": [
+    "invisible"
+   ]
+  },
+  {
+   "s": "𝐛​𝐨𝐧𝐮𝐬",
+   "value": "bonus",
+   "label": "styled",
+   "also": [
+    "invisible"
+   ]
+  },
+  {
+   "s": "𝐡​𝐚𝐝𝐢𝐚𝐡",
+   "value": "hadiah",
+   "label": "styled",
+   "also": [
+    "invisible"
+   ]
+  },
+  {
+   "s": "🇫 🇷 🇪 🇪",
+   "value": "free",
+   "label": "styled",
+   "also": [
+    "spaced"
+   ]
+  },
+  {
+   "s": "Ｆ R 3 3",
+   "value": "free",
+   "label": "spaced",
+   "also": [
+    "styled",
+    "leet"
+   ]
+  }
+ ]
+}

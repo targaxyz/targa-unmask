@@ -4,184 +4,85 @@ Spammers write "ｆｒｅｅ", "f r e e", "fr​ee" (with a zero-width space),
 "frее" (with Cyrillic "е") or "fr33" so a keyword filter does not see "free".
 :func:`unmask` turns all of these back into plain text for matching,
 :func:`contains` looks for words in it, and :func:`tricks` says which tricks
-were used.
+were used. :func:`unmask_mapped` returns the same text with a map back to the
+original, and :func:`findings` lists each disguised word with its place, a
+confidence and the reasons, as :class:`targa_finding.Finding` objects.
 """
 
 from __future__ import annotations
 
-import json
 import re
 import unicodedata
-from bisect import bisect_right
 from collections.abc import Iterable
+from dataclasses import dataclass, replace
 from functools import lru_cache
-from importlib import resources
+from typing import Any
 
-__all__ = ["unmask", "contains", "tricks", "TRICKS", "UNICODE_VERSION"]
+from targa_finding import Confidence, Finding, Kind, Reason, Span
 
-__version__ = "0.1.1"
+from ._mapped import legitimate_joiner
+from ._tables import (
+    UNICODE_VERSION,
+    _LOOKALIKE,
+    _LOOKALIKE_SET,
+    _by_proto,
+    _is_ignorable,
+    _latin_letter,
+    _protos,
+    _script,
+)
+
+__all__ = [
+    "unmask",
+    "unmask_mapped",
+    "findings",
+    "findings_with",
+    "contains",
+    "tricks",
+    "Options",
+    "Unmasked",
+    "TRICKS",
+    "UNICODE_VERSION",
+    "Finding",
+    "Kind",
+    "Confidence",
+    "Span",
+    "Reason",
+]
+
+__version__ = "0.2.0"
 
 TRICKS = ("invisible", "styled", "spaced", "mixed_script", "leet")
 """Names :func:`tricks` can return."""
 
 
-# --- data -------------------------------------------------------------------
-
-
-@lru_cache(maxsize=None)
-def _data() -> dict:
-    text = resources.files("targa_unmask").joinpath("data.json").read_text(encoding="utf-8")
-    return json.loads(text)
-
-
-UNICODE_VERSION: str = _data()["unicode"]
-"""Unicode version of the bundled script and confusables data."""
-
-
-class _Ranges:
-    def __init__(self, packed: str, value=lambda v: True) -> None:
-        self._lo: list[int] = []
-        self._hi: list[int] = []
-        self._v: list = []
-        for entry in packed.split(","):
-            span, _, v = entry.partition(":")
-            lo, _, hi = span.partition("-")
-            self._lo.append(int(lo, 16))
-            self._hi.append(int(hi or lo, 16))
-            self._v.append(value(v))
-
-    def get(self, cp: int):
-        i = bisect_right(self._lo, cp) - 1
-        if i >= 0 and cp <= self._hi[i]:
-            return self._v[i]
-        return None
-
-
-def _char_map(packed: str) -> dict[str, str]:
-    out = {}
-    for entry in packed.split(","):
-        src, dst = entry.split(":")
-        out[chr(int(src, 16))] = chr(int(dst, 16))
-    return out
-
-
-@lru_cache(maxsize=None)
-def _scripts() -> _Ranges:
-    names = _data()["script_names"]
-    return _Ranges(_data()["scripts"], lambda v: names[int(v, 16)])
-
-
-@lru_cache(maxsize=None)
-def _ignorable() -> _Ranges:
-    return _Ranges(_data()["ignorable"])
-
-
-@lru_cache(maxsize=None)
-def _protos() -> dict[str, str]:
-    """Letter of a look-alike alphabet -> its UTS #39 prototype ("а" -> "a")."""
-    return _char_map(_data()["protos"])
-
-
-@lru_cache(maxsize=None)
-def _small_caps() -> dict[str, str]:
-    return _char_map(_data()["small_caps"])
-
-
-def _script(ch: str) -> str:
-    if not ch:  # no base letter yet: text that starts with a combining mark
-        return "Unknown"
-    return _scripts().get(ord(ch)) or "Unknown"
-
-
-_LOOKALIKE = tuple(_data()["lookalike_scripts"])
-_LOOKALIKE_SET = frozenset(_LOOKALIKE)
-
-
-@lru_cache(maxsize=None)
-def _latin_letter() -> dict[str, str]:
-    """Lower-case letters of any look-alike alphabet that read as one plain Latin letter."""
-    out = {}
-    for src, proto in _protos().items():
-        if "a" <= proto.lower() <= "z" and src == src.lower():
-            out[src] = proto.lower()
-    out.update(_small_caps())
-    return out
-
-
-@lru_cache(maxsize=None)
-def _by_proto() -> dict[tuple[str, str], str]:
-    """(prototype, script) -> the lower-case letter of that script drawn that way."""
-    out: dict[tuple[str, str], str] = {}
-    pairs = list(_protos().items())
-    pairs += [(p, p) for p in set(_protos().values())]
-    for src, proto in sorted(pairs, key=lambda p: ord(p[0])):
-        if src != src.lower():
-            continue
-        key = (proto.lower(), _script(src))
-        out.setdefault(key, src)
-    return out
-
-
 # --- step 1: invisible characters -------------------------------------------
 
-_ZWNJ, _ZWJ = "‌", "‍"
-
-# Scripts whose ordinary spelling puts a zero-width (non-)joiner inside words:
-# Persian, Urdu and the Indic scripts, among others. Removing it there is
-# harmless for matching, but it is not a trick, so tricks() does not count it.
-_JOINER_SCRIPTS = frozenset(
-    {
-        "Arabic", "Syriac", "Thaana", "Nko", "Mongolian", "Devanagari", "Bengali",
-        "Gurmukhi", "Gujarati", "Oriya", "Tamil", "Telugu", "Kannada", "Malayalam",
-        "Sinhala", "Khmer", "Myanmar", "Tibetan",
-    }
-)
+_ZWNJ, _ZWJ = "\u200c", "\u200d"
 
 # Characters that render as blank space without being whitespace.
 _BLANKS = {"⠀": " "}  # BRAILLE PATTERN BLANK
 
 
-def _is_ignorable(ch: str) -> bool:
-    return _ignorable().get(ord(ch)) is True
-
-
-def _is_emoji(ch: str) -> bool:
-    return unicodedata.category(ch) == "So" or 0x1F3FB <= ord(ch) <= 0x1F3FF
-
-
-def _base_before(text: str, i: int) -> str:
-    """The character before position ``i``, skipping combining marks and ignorables."""
-    j = i - 1
-    while j >= 0 and (unicodedata.category(text[j]) in ("Mn", "Mc", "Me") or _is_ignorable(text[j])):
-        j -= 1
-    return text[j] if j >= 0 else ""
-
-
-def _legitimate_joiner(text: str, i: int) -> bool:
-    """A ZWNJ/ZWJ that ordinary writing or an emoji sequence puts there."""
-    prev = _base_before(text, i)
-    nxt = text[i + 1] if i + 1 < len(text) else ""
-    if text[i] == _ZWJ and prev and nxt and _is_emoji(prev) and _is_emoji(nxt):
-        return True
-    if prev and _script(prev) in _JOINER_SCRIPTS:
-        return not (nxt.isalpha() and _script(nxt) not in _JOINER_SCRIPTS)
-    return False
-
-
 def _strip_invisible(text: str) -> tuple[str, bool]:
     out = []
     tricked = False
+    base: str | None = None  # last character that is neither a mark nor ignorable
+    n = len(text)
     for i, ch in enumerate(text):
         if ch in _BLANKS:
             out.append(_BLANKS[ch])
+            base = ch
         elif _is_ignorable(ch):
-            if ch in (_ZWNJ, _ZWJ) and _legitimate_joiner(text, i):
+            if ch in (_ZWNJ, _ZWJ) and legitimate_joiner(ch, base, text[i + 1] if i + 1 < n else None):
                 continue
             # Variation selectors only pick an emoji or text form.
             if not (0xFE00 <= ord(ch) <= 0xFE0F or 0xE0100 <= ord(ch) <= 0xE01EF):
                 tricked = True
         else:
             out.append(ch)
+            if unicodedata.category(ch) not in ("Mn", "Mc", "Me"):
+                base = ch
     return "".join(out), tricked
 
 
@@ -389,7 +290,134 @@ def _steps(text: str, *, accents: bool, lower: bool) -> tuple[str, set[str]]:
     return text, found
 
 
-def unmask(text: str, *, leet: bool = False, accents: bool = True, lower: bool = True) -> str:
+@dataclass(frozen=True)
+class Options:
+    """What :func:`unmask`, :func:`unmask_mapped` and :func:`findings_with` do
+    beyond their fixed steps.
+
+    The default reads leetspeak as written, drops accents and lower-cases. The
+    switches added in 0.2 (``split_letters``, ``tags``, ``emoji_letters``,
+    ``leet_in_context``, ``strike_through``) are off by default, so
+    :func:`unmask` gives the answers it always gave; :meth:`Options.thorough`
+    turns them all on and is what :func:`findings` uses.
+    """
+
+    #: Read digits and symbols inside words as letters ("fr33" becomes "free").
+    #: Also changes ordinary words with digits ("covid19" becomes "covidig").
+    leet: bool = False
+    #: Drop accents and other marks on Latin letters ("frée" becomes "free").
+    accents: bool = True
+    #: Lower-case the text and fold mixed alphabets.
+    lower: bool = True
+    #: Join letters split by any mix of separators ("f.r-e_e", one letter per
+    #: line), with care for ordinary text: four or more single letters or
+    #: digits, at least half of them letters; lists ("a b c d"), stutters,
+    #: initials, abbreviations ("U.S.A.", "J. R. R. Tolkien") and arithmetic
+    #: ("a*x+b*y") stay apart.
+    split_letters: bool = False
+    #: Decode text hidden in Unicode tag characters (U+E0020 to U+E007E)
+    #: instead of dropping it. The tags of a subdivision flag stay a flag.
+    tags: bool = False
+    #: Read more emoji and enclosed characters as letters: a lone regional
+    #: indicator, squared words (🆓 is "free"), circled digits (❶ is "1"), and
+    #: ⭕ ❌ 💲 © ® between two letters.
+    emoji_letters: bool = False
+    #: Read leetspeak only where the context shows it ("b1tc0in", "fr33");
+    #: numbers, prices, versions, "covid19", "mp3", hexadecimal, mixed case,
+    #: links and a short list of everyday names stay as written. ``leet``
+    #: wins when both are on.
+    leet_in_context: bool = False
+    #: Drop a strike-through or other overlay mark (U+0334 to U+0338) on
+    #: letters of every script, not only Latin ones. Needs ``accents``.
+    strike_through: bool = False
+
+    @classmethod
+    def thorough(cls) -> Options:
+        """The defaults plus every switch that widens coverage:
+        ``split_letters``, ``tags``, ``emoji_letters``, ``leet_in_context``
+        and ``strike_through``. This is what :func:`findings` uses."""
+        return cls(split_letters=True, tags=True, emoji_letters=True, leet_in_context=True, strike_through=True)
+
+    def replace(self, **changes: Any) -> Options:
+        """The same options with some switches changed:
+        ``Options.thorough().replace(lower=False)``."""
+        return replace(self, **changes)
+
+    def _is_original(self) -> bool:
+        return not (self.split_letters or self.tags or self.emoji_letters or self.leet_in_context or self.strike_through)
+
+
+class Unmasked:
+    """Unmasked text together with a map back to the original, as returned by
+    :func:`unmask_mapped`.
+
+    Run your own matcher on :attr:`text`, then ask :meth:`original_span` where
+    a match sits in what the person actually wrote.
+    """
+
+    __slots__ = ("text", "original", "_map", "_offsets")
+
+    def __init__(self, original: str, cells: list[Any]) -> None:
+        #: The unmasked text: the same string :func:`unmask` returns for the
+        #: same options. The map belongs to this exact string.
+        self.text: str = "".join(cell.c for cell in cells)
+        #: The text that was unmasked.
+        self.original: str = original
+        self._map: list[tuple[int, int]] = [(cell.start, cell.end) for cell in cells]
+        self._offsets: Any = None
+
+    def original_span(self, start: int, end: int) -> Span:
+        """Where ``self.text[start:end]`` came from in the original, as a
+        :class:`targa_finding.Span` of the original text.
+
+        ``start`` and ``end`` are code-point offsets of :attr:`text`, as
+        Python indexes it. The span starts at the first original character
+        behind the range and ends after the last one, so it also covers what
+        was removed between them: separators inside a spaced-out word,
+        zero-width characters, strike-through marks. A range past the end is
+        cut short; an empty range gives an empty span at the matching place.
+        One character of the original may become several ("ﬁ" becomes "fi")
+        and several may become one; either way the span covers every original
+        character involved. Never raises.
+        """
+        if self._offsets is None:
+            from ._findings import Offsets
+
+            self._offsets = Offsets(self.original)
+        n = len(self._map)
+        start = min(max(start, 0), n)
+        end = max(min(end, n), start)
+        if start == end:
+            if start < n:
+                at = self._map[start][0]
+            else:
+                at = self._map[-1][1] if self._map else 0
+            return self._offsets.span(at, at)
+        chars = self._map[start:end]
+        lo = min(c[0] for c in chars)
+        hi = max(c[1] for c in chars)
+        return self._offsets.span(lo, max(lo, hi))
+
+    def __repr__(self) -> str:
+        return f"Unmasked(text={self.text!r})"
+
+
+def _options(options: Options | None, leet: bool, accents: bool, lower: bool) -> Options:
+    if options is None:
+        return Options(leet=leet, accents=accents, lower=lower)
+    if not isinstance(options, Options):
+        raise TypeError(f"options must be targa_unmask.Options, not {type(options).__name__}")
+    return options
+
+
+def unmask(
+    text: str,
+    options: Options | None = None,
+    *,
+    leet: bool = False,
+    accents: bool = True,
+    lower: bool = True,
+) -> str:
     """Plain text for matching, with the tricks that hide words undone.
 
     In order: invisible characters (zero-width spaces, soft hyphens, bidi
@@ -407,12 +435,64 @@ def unmask(text: str, *, leet: bool = False, accents: bool = True, lower: bool =
     without it. ``accents=False`` keeps accents; ``lower=False`` keeps case
     and skips the alphabet folding, which works on lower-case letters.
 
+    Pass an :class:`Options` instead of the keywords for the wider switches
+    (``Options.thorough()``); when ``options`` is given the keywords are
+    ignored.
+
     The result is for matching, not for display.
     """
-    text, _ = _steps(text, accents=accents, lower=lower)
-    if leet:
+    opts = _options(options, leet, accents, lower)
+    if not opts._is_original():
+        return unmask_mapped(text, opts).text
+    text, _ = _steps(text, accents=opts.accents, lower=opts.lower)
+    if opts.leet:
         text = _unleet(text)
     return _SPACES.sub(" ", text).strip()
+
+
+def unmask_mapped(text: str, options: Options | None = None) -> Unmasked:
+    """:func:`unmask`, with a map from the unmasked text back to the original.
+
+    ``Unmasked.text`` is exactly what :func:`unmask` returns for the same text
+    and options, and ``Unmasked.original_span(start, end)`` turns a range of it
+    into the :class:`targa_finding.Span` of ``text`` it came from::
+
+        u = unmask_mapped("Get ｆ.ｒ.ｅ.ｅ coins")
+        at = u.text.index("free")
+        span = u.original_span(at, at + 4)   # "ｆ.ｒ.ｅ.ｅ" in the original
+
+    Takes time linear in the length of the text.
+    """
+    from ._mapped import trace
+
+    cells, _ = trace(text, _options(options, False, True, True))
+    return Unmasked(text, cells)
+
+
+def findings(text: str) -> list[Finding]:
+    """Every disguised word in ``text``: what it reads as, where it is, how sure
+    the tool is and why. The same as ``findings_with(text, Options.thorough())``.
+
+    Each :class:`targa_finding.Finding` has ``kind`` ``Kind.DISGUISE``; a
+    ``label`` naming the trick (``"invisible"``, ``"styled"``, ``"spaced"``,
+    ``"mixed_script"``, ``"leet"``, or ``"tags"`` for text hidden in Unicode
+    tag characters; when a word uses several, the one the tool is surest of);
+    a ``value``, the plain word as it stands in the unmasked text (empty for
+    invisible characters between words); a ``span`` over the original word,
+    separators and invisible characters included; a ``confidence``; and
+    ``reasons`` with stable codes. Findings come in the order of their
+    position in ``text``.
+    """
+    return findings_with(text, Options.thorough())
+
+
+def findings_with(text: str, options: Options) -> list[Finding]:
+    """:func:`findings` for your own :class:`Options`: what :func:`unmask`
+    undoes with these options, word by word. A trick the options leave alone is
+    not reported."""
+    from ._findings import findings as _run
+
+    return _run(text, _options(options, False, True, True))
 
 
 def tricks(text: str) -> set[str]:

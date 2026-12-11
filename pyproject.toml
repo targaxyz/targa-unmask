@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "targa-unmask"
-version = "0.1.1"
-description = "Undo the text tricks that hide words from spam filters: zero-width characters, spaced-out letters, fullwidth and emoji letters, mixed alphabets, leetspeak."
+version = "0.2.0"
+description = "Undo the text tricks that hide words from spam filters: zero-width characters, spaced-out letters, fullwidth and emoji letters, mixed alphabets, leetspeak, hidden tag text. Reports each disguised word with its place, confidence and reasons."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -18,12 +18,16 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Communications :: Chat",
     "Topic :: Security",
     "Topic :: Text Processing :: Filters",
     "Typing :: Typed",
 ]
-dependencies = []
+dependencies = ["targa-finding>=0.1,<0.2"]
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
@@ -37,7 +41,7 @@ Issues = "https://github.com/targaxyz/targa-unmask-py/issues"
 packages = ["src/targa_unmask"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "scripts", "README.md", "LICENSE", "LICENSE-UNICODE"]
+include = ["src", "tests", "scripts", "README.md", "CHANGELOG.md", "LICENSE", "LICENSE-UNICODE"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
