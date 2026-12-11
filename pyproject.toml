@@ -30,8 +30,8 @@ test = ["pytest>=7"]
 
 [project.urls]
 Homepage = "https://targa.dev/developers"
-Source = "https://github.com/targaxyz/targa-unmask"
-Issues = "https://github.com/targaxyz/targa-unmask/issues"
+Source = "https://github.com/targaxyz/targa-unmask-py"
+Issues = "https://github.com/targaxyz/targa-unmask-py/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/targa_unmask"]

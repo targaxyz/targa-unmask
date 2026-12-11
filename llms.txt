@@ -46,7 +46,7 @@ async def screen(message):
 
 ## Links
 
-- Source: https://github.com/targaxyz/targa-unmask
+- Source: https://github.com/targaxyz/targa-unmask-py
 - JavaScript: `npm install targa-unmask` (https://github.com/targaxyz/targa-unmask-js)
 - More open-source tools: https://targa.dev/developers
 - Made by Targa, the Telegram anti-spam bot: https://targa.dev
