@@ -1,7 +1,7 @@
 # targa-unmask
 
-[![Tests](https://github.com/targaxyz/targa-unmask/actions/workflows/test.yml/badge.svg)](https://github.com/targaxyz/targa-unmask/actions/workflows/test.yml)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://github.com/targaxyz/targa-unmask)
+[![Tests](https://github.com/targaxyz/targa-unmask-py/actions/workflows/test.yml/badge.svg)](https://github.com/targaxyz/targa-unmask-py/actions/workflows/test.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://github.com/targaxyz/targa-unmask-py)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Undo the text tricks that hide words from a spam filter, in Python.
