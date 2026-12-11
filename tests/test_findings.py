@@ -204,14 +204,14 @@ def test_findings_round_trip_through_json():
 
 
 def test_ordinary_lines_raise_no_alarm():
-    lines = load("innocent.json")["lines"]
+    lines = load("data/innocent.json")["lines"]
     assert len(lines) >= 300
     alarms = [line for line in lines if any(f.confidence >= Confidence.MEDIUM for f in tu.findings(line))]
     assert alarms == []
 
 
 def test_disguised_lines_are_caught():
-    rows = load("disguised.json")["rows"]
+    rows = load("data/disguised.json")["rows"]
     caught = sure = 0
     for row in rows:
         labels = [row["label"], *row.get("also", [])]
